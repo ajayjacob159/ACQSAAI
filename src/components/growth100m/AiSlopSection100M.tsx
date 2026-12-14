@@ -90,7 +90,7 @@ export const AiSlopSection100M: React.FC = () => {
                   onClick={() => setViewMode('ai')}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all flex items-center gap-1.5 ${
                     viewMode === 'ai'
-                      ? 'bg-[#d64545]/12 text-[#a82424] font-semibold'
+                      ? 'bg-[#d64545]/15 text-[#a82424] font-semibold'
                       : 'text-[#4b5163]'
                   }`}
                 >

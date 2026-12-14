@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Linkedin, Mail, Twitter } from 'lucide-react';
 import { addSubscriber } from '../../lib/supabase';
-import logo100m from '../../assets/100m-logo.png';
+import logo100mLight from '../../assets/100m-logo-light.png';
 
 export const Growth100mFooter: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -26,15 +26,18 @@ export const Growth100mFooter: React.FC = () => {
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 py-16 space-y-14">
         {/* Newsletter & Identity Top Strip */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-12 border-b border-[#ffffff17] items-center">
-          <div className="lg:col-span-6 space-y-3">
+          <div className="lg:col-span-6 space-y-4">
             <Link
               to="/100m"
-              className="inline-block rounded-xl bg-[#001123] px-3.5 py-2 border border-white/15 shadow-xs"
+              className="inline-block group"
+              aria-label="$100M MOVEMENT Home"
             >
               <img
-                src={logo100m}
+                src={logo100mLight}
                 alt="$100M MOVEMENT"
-                className="h-9 sm:h-10 w-auto object-contain"
+                width={212}
+                height={52}
+                className="h-11 sm:h-13 w-auto object-contain transition-opacity duration-200 group-hover:opacity-90"
               />
             </Link>
             <p className="text-sm text-[#ffffff9e] max-w-md leading-relaxed">
@@ -153,8 +156,19 @@ export const Growth100mFooter: React.FC = () => {
           </div>
         </div>
 
+        {/* Signature Footer Logo Showcase */}
+        <div className="py-4 border-t border-[#ffffff17] flex justify-center">
+          <img
+            src={logo100mLight}
+            alt="$100M MOVEMENT"
+            width={260}
+            height={64}
+            className="h-14 sm:h-16 w-auto object-contain opacity-95"
+          />
+        </div>
+
         {/* Bottom Copyright & Legal */}
-        <div className="pt-8 border-t border-[#ffffff17] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#ffffff61]">
+        <div className="pt-6 border-t border-[#ffffff17] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#ffffff61]">
           <div>
             © {new Date().getFullYear()} ACQSA AI · $100M Growth Practice. All rights reserved.
           </div>

@@ -79,7 +79,7 @@ export const Growth100mProfileAuditPage: React.FC = () => {
           <div className="bg-white border border-[#e4e1f2] rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm">
             <div className="flex items-center justify-between flex-wrap gap-2 border-b border-[#e4e1f2] pb-3">
               <span className="text-xs font-mono font-bold text-[#3e3799]">EXAMPLE AI AUDIT FINDING · HEADLINE</span>
-              <span className="px-2.5 py-0.5 rounded-full bg-[#d64545]/12 text-[#a82424] font-mono text-xs font-bold">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#d64545]/15 text-[#a82424] font-mono text-xs font-bold">
                 Score: 4 / 10
               </span>
             </div>

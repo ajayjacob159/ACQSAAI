@@ -13,7 +13,8 @@ import {
   Lightbulb,
   Wrench,
 } from 'lucide-react';
-import logo100m from '../../assets/100m-logo.png';
+import logo100mLight from '../../assets/100m-logo-light.png';
+import logo100mDark from '../../assets/100m-logo-dark.png';
 
 interface Growth100mNavbarProps {
   transparentOverHero?: boolean;
@@ -86,8 +87,8 @@ export const Growth100mNavbar: React.FC<Growth100mNavbarProps> = ({ transparentO
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 font-editorial-sans ${
         isLightOverlay
-          ? 'bg-[#0a0c14]/35 backdrop-blur-md border-b border-white/10 text-[#fff8f0]'
-          : 'bg-[#f7f6fb]/92 backdrop-blur-xl border-b border-[#e4e1f2] text-[#020915] shadow-2xs'
+          ? 'bg-[#0a0c14]/45 backdrop-blur-md border-b border-white/15 text-[#fff8f0]'
+          : 'bg-[#f7f6fb]/95 backdrop-blur-xl border-b border-[#e4e1f2] text-[#020915] shadow-sm'
       }`}
     >
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 h-[72px] flex items-center justify-between gap-4">
@@ -111,13 +112,13 @@ export const Growth100mNavbar: React.FC<Growth100mNavbarProps> = ({ transparentO
             className="flex items-center group"
             aria-label="$100M Movement Home"
           >
-            <div className="rounded-xl bg-[#001123] px-2.5 py-1 border border-white/15 shadow-xs transition-transform duration-200 group-hover:scale-[1.03]">
-              <img
-                src={logo100m}
-                alt="$100M MOVEMENT"
-                className="h-7 sm:h-8 w-auto object-contain"
-              />
-            </div>
+            <img
+              src={isLightOverlay ? logo100mLight : logo100mDark}
+              alt="$100M MOVEMENT"
+              width={147}
+              height={36}
+              className="h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03]"
+            />
           </Link>
         </div>
 

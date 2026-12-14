@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { HERO_CLIENT_LOGOS } from '../../data/growth100mData';
-import logo100m from '../../assets/100m-logo.png';
+import logo100mLight from '../../assets/100m-logo-light.png';
 
 export const Growth100mHero: React.FC = () => {
   return (
@@ -30,15 +30,15 @@ export const Growth100mHero: React.FC = () => {
           initial={{ opacity: 0.9, y: 6 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
-          className="inline-flex flex-col items-center gap-3"
+          className="inline-flex flex-col items-center gap-4"
         >
-          <div className="rounded-2xl bg-[#001123]/90 border border-white/20 px-4 py-2 backdrop-blur-md shadow-xl">
-            <img
-              src={logo100m}
-              alt="$100M MOVEMENT"
-              className="h-9 sm:h-11 w-auto object-contain"
-            />
-          </div>
+          <img
+            src={logo100mLight}
+            alt="$100M MOVEMENT"
+            width={196}
+            height={48}
+            className="h-10 sm:h-12 w-auto object-contain drop-shadow-[0_6px_20px_rgba(0,0,0,0.45)]"
+          />
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-md text-[11px] font-mono uppercase tracking-widest text-[#fff8f0]/90">
             <span className="w-1.5 h-1.5 rounded-full bg-[#a99cff]" />
             <span>Human-Led Executive LinkedIn Growth Engine</span>
