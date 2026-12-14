@@ -12,8 +12,8 @@ import {
   Scale,
   Lightbulb,
   Wrench,
-  Layers,
 } from 'lucide-react';
+import logo100m from '../../assets/100m-logo.png';
 
 interface Growth100mNavbarProps {
   transparentOverHero?: boolean;
@@ -108,16 +108,16 @@ export const Growth100mNavbar: React.FC<Growth100mNavbarProps> = ({ transparentO
 
           <Link
             to="/100m"
-            className="flex items-center gap-2 group"
-            aria-label="ACQSA $100M Growth System Home"
+            className="flex items-center group"
+            aria-label="$100M Movement Home"
           >
-            <span
-              className={`font-editorial text-2xl font-medium tracking-tight transition-colors ${
-                isLightOverlay ? 'text-[#fff8f0]' : 'text-[#020915]'
-              }`}
-            >
-              ACQSA <em className={isLightOverlay ? 'text-[#a99cff]' : 'text-[#3e3799]'}> $100M</em>
-            </span>
+            <div className="rounded-xl bg-[#001123] px-2.5 py-1 border border-white/15 shadow-xs transition-transform duration-200 group-hover:scale-[1.03]">
+              <img
+                src={logo100m}
+                alt="$100M MOVEMENT"
+                className="h-7 sm:h-8 w-auto object-contain"
+              />
+            </div>
           </Link>
         </div>
 

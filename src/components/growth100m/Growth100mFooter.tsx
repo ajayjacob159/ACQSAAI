@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Linkedin, Mail, Twitter } from 'lucide-react';
 import { addSubscriber } from '../../lib/supabase';
+import logo100m from '../../assets/100m-logo.png';
 
 export const Growth100mFooter: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -25,9 +26,16 @@ export const Growth100mFooter: React.FC = () => {
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 py-16 space-y-14">
         {/* Newsletter & Identity Top Strip */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-12 border-b border-[#ffffff17] items-center">
-          <div className="lg:col-span-6 space-y-2.5">
-            <Link to="/100m" className="inline-block font-editorial text-3xl text-white tracking-tight">
-              ACQSA <em className="text-[#a99cff]">$100M</em>
+          <div className="lg:col-span-6 space-y-3">
+            <Link
+              to="/100m"
+              className="inline-block rounded-xl bg-[#001123] px-3.5 py-2 border border-white/15 shadow-xs"
+            >
+              <img
+                src={logo100m}
+                alt="$100M MOVEMENT"
+                className="h-9 sm:h-10 w-auto object-contain"
+              />
             </Link>
             <p className="text-sm text-[#ffffff9e] max-w-md leading-relaxed">
               Human-crafted LinkedIn strategy, executive ghostwriting, and buying-signal outbound for B2B founders who want measurable pipeline without the AI accent.
