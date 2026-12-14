@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ArrowRight, Home, ChevronDown, Sparkles, Layers, BookOpen } from 'lucide-react';
+import { Menu, X, ArrowRight, Home, ChevronDown, Sparkles, Layers, BookOpen, TrendingUp } from 'lucide-react';
 import { SERVICES_DATA } from './ServicesSection';
 import logoImg from '../assets/logo.png';
 
@@ -208,6 +208,15 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
               <BookOpen className="w-3.5 h-3.5 text-[#FF1B6B] group-hover:scale-110 transition-transform" />
               <span>Blogs</span>
             </Link>
+
+            {/* Dedicated $100M Flagship Experience Link */}
+            <Link
+              to="/100m"
+              className="px-3.5 py-1.5 text-xs font-poppins font-bold text-[#3e3799] bg-[#f4f0ff] hover:bg-[#685bff] hover:text-white border border-[#e4e1f2] rounded-full transition-all flex items-center gap-1.5 group shadow-2xs"
+            >
+              <TrendingUp className="w-3.5 h-3.5 text-[#685bff] group-hover:text-white transition-colors" />
+              <span>$100M</span>
+            </Link>
           </nav>
 
           {/* Desktop Right Action Area: Book Strategy Call CTA */}
@@ -350,6 +359,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
                     <span>Blogs & Playbooks</span>
                   </span>
                   <span className="text-[10px] font-mono font-bold text-[#FF1B6B] bg-pink-50 px-2 py-0.5 rounded-full border border-pink-100">Direct Share</span>
+                </Link>
+
+                {/* Mobile $100M Link */}
+                <Link 
+                  to="/100m" 
+                  onClick={() => setMobileMenuOpen(false)} 
+                  className="flex items-center justify-between text-xs font-poppins font-bold text-[#3e3799] py-2.5 px-3 rounded-xl bg-[#f4f0ff] hover:bg-[#e9e4ff] transition-colors border-b border-slate-100/70"
+                >
+                  <span className="flex items-center gap-2">
+                    <TrendingUp className="w-3.5 h-3.5 text-[#685bff]" />
+                    <span>$100M Growth System</span>
+                  </span>
+                  <span className="text-[10px] font-mono font-bold text-white bg-[#685bff] px-2 py-0.5 rounded-full">Flagship</span>
                 </Link>
               </nav>
 

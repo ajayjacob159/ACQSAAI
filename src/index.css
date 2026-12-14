@@ -75,6 +75,19 @@
   animation: marquee 25s linear infinite;
 }
 
+/* Typography utilities for Editorial $100M Experience */
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.font-editorial-sans {
+  font-family: 'DM Sans', 'Inter', sans-serif;
+}
+
+.font-hand {
+  font-family: 'Caveat', cursive;
+}
+
 /* Reduced Motion Accessibility */
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after {
