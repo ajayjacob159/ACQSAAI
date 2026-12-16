@@ -53,11 +53,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
           <Link 
             to="/" 
             className="flex items-center gap-2 group shrink-0"
-            aria-label="ACQSA AI Home"
+            aria-label="$100M EMPIRE Home"
           >
             <img 
               src={logoImg} 
-              alt="ACQSA AI" 
+              alt="$100M EMPIRE" 
+              width={151}
+              height={36}
               className="h-8 sm:h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105" 
             />
           </Link>
