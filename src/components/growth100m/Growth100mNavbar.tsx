@@ -110,12 +110,12 @@ export const Growth100mNavbar: React.FC<Growth100mNavbarProps> = ({ transparentO
           <Link
             to="/100m"
             className="flex items-center group"
-            aria-label="$100M Movement Home"
+            aria-label="$100M Empire Home"
           >
             <img
               src={isLightOverlay ? logo100mLight : logo100mDark}
-              alt="$100M MOVEMENT"
-              width={147}
+              alt="$100M EMPIRE"
+              width={151}
               height={36}
               className="h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03]"
             />

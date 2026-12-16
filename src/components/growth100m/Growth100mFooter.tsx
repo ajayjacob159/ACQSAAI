@@ -30,12 +30,12 @@ export const Growth100mFooter: React.FC = () => {
             <Link
               to="/100m"
               className="inline-block group"
-              aria-label="$100M MOVEMENT Home"
+              aria-label="$100M EMPIRE Home"
             >
               <img
                 src={logo100mLight}
-                alt="$100M MOVEMENT"
-                width={212}
+                alt="$100M EMPIRE"
+                width={218}
                 height={52}
                 className="h-11 sm:h-13 w-auto object-contain transition-opacity duration-200 group-hover:opacity-90"
               />
@@ -160,8 +160,8 @@ export const Growth100mFooter: React.FC = () => {
         <div className="py-4 border-t border-[#ffffff17] flex justify-center">
           <img
             src={logo100mLight}
-            alt="$100M MOVEMENT"
-            width={260}
+            alt="$100M EMPIRE"
+            width={268}
             height={64}
             className="h-14 sm:h-16 w-auto object-contain opacity-95"
           />

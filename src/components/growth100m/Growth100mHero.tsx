@@ -34,8 +34,8 @@ export const Growth100mHero: React.FC = () => {
         >
           <img
             src={logo100mLight}
-            alt="$100M MOVEMENT"
-            width={196}
+            alt="$100M EMPIRE"
+            width={201}
             height={48}
             className="h-10 sm:h-12 w-auto object-contain drop-shadow-[0_6px_20px_rgba(0,0,0,0.45)]"
           />
