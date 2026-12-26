@@ -39,13 +39,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenNewsletter }) => {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-slate-200 pb-10">
           
           <div className="space-y-2 max-w-sm">
-            <a href="#" className="flex items-center gap-2.5" aria-label="$100M EMPIRE">
+            <a href="#" className="flex items-center gap-2.5">
               <img 
                 src={logoImg} 
-                alt="$100M EMPIRE" 
-                width={142}
-                height={34}
-                className="h-8 sm:h-9 w-auto object-contain" 
+                alt="ACQSA AI" 
+                className="h-8 w-auto object-contain" 
               />
             </a>
             <p className="text-xs text-slate-500 font-medium leading-relaxed">
@@ -165,14 +163,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenNewsletter }) => {
           </div>
         </div>
 
-        {/* Signature Watermark Logo */}
+        {/* Massive Signature ACQSA AI Watermark Logo */}
         <div className="pt-2 pb-2 text-center select-none overflow-hidden border-b border-slate-100 flex flex-col items-center justify-center">
           <img 
             src={logoImg} 
-            alt="$100M EMPIRE" 
-            width={480}
-            height={115}
-            className="w-full max-w-md sm:max-w-lg h-auto object-contain opacity-90 hover:opacity-100 transition-opacity duration-300" 
+            alt="ACQSA AI" 
+            className="w-full max-w-lg sm:max-w-xl md:max-w-2xl h-auto object-contain opacity-85 hover:opacity-100 transition-opacity duration-300" 
           />
         </div>
 
